@@ -2,6 +2,8 @@
 
 > 全代码均由人工核验，放心食用
 
+> 感谢FuCubeAPI基于本服务API支持 希望他们在这条路上走得更好! URL:https://api.350607.xyz/ 
+
 Agent Next 的 Pro 版，给正常或者稍微好一点的电脑用。跟 Flash 完全是两套东西，代码不共用，数据也不共用，装在一起互不影响。
 
 ![Pro 主界面](screenshot-pro.png)
