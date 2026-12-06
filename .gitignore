@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pip-temp/
+data/
+tests/_*.db*
+tests/_*shot*
+debug.log
+*.log
+data-backup*/
+backups/
+*.ant
+pip-*
+tests/logs/
