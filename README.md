@@ -27,9 +27,7 @@ httpx 0.29.0
 markdown 3.11.4
 ```
 
-本机已经装好了，直接双击 `run-pro.bat` 就能开。想连控制台一起开就双击 `run-pro-console.bat`，它会额外拉一个 `Agent Next Pro Console` 窗口跟日志。
-
-换机器或者 `.venv` 没了，先双击 `setup-pro.bat`，它会建虚拟环境并 `pip install -r requirements.txt`。装的时候会开一个 cmd 窗口，装完自己停。
+先双击 `setup-pro.bat`，它会建虚拟环境并 `pip install -r requirements.txt`。装的时候会开一个 cmd 窗口，静待佳音就行了
 
 命令行启动也行：
 
@@ -37,7 +35,7 @@ markdown 3.11.4
 .venv\Scripts\python.exe app.py
 ```
 
-第一次打开会建一个空的 `DeepSeek` 档案，去设置里填地址、Key、模型。设置里内置了 DeepSeek、OpenAI、Ollama、LM Studio 几个预设，点一下把地址和模型带进来，再改自己的。
+第一次打开会建一个空的 `DeepSeek` 档案，去设置里填地址、Key、模型。设置里内置了 DeepSeek、OpenAI、Ollama、LM Studio 几个预设，点一下把地址和模型带进来，再改自己的
 
 ## 和 Flash 不一样的地方
 
@@ -141,6 +139,8 @@ Pro 不会碰 Flash 的 `data/`。
 开发控制台只留内存里的日志，关掉就没了；要留档用 `run-pro-console.bat`。
 
 单开第二个实例会提示一句然后退出。
+
+>我懒得修了
 
 ## 制作信息
 
